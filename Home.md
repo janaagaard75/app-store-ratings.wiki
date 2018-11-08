@@ -4,4 +4,4 @@ Testing GitHub's wiki system.
 - Renaming a pages does not update the links to the page. If pages are edited in a text editor doing search-and-replace should fix this.
 - The wiki has its own git repository.
 
-[[My second page]] &middot; [[Third page]]
+[[My second page]] &middot; [[Third Page]]
