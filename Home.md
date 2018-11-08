@@ -4,3 +4,5 @@ Testing GitHub's wiki system.
 - How do you create new pages?
 - Is there a good search function?
 - How does it handle orphaned pages?
+
+[Second page](second-page)
