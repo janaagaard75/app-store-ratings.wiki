@@ -6,3 +6,5 @@ Testing GitHub's wiki system.
 - How does it handle orphaned pages?
 
 [Second page](second-page)
+
+[[Third page]]
